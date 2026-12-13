@@ -2,6 +2,7 @@ import wt from "./discrete-wavelets/src/wt";
 import type {Wavelet, WaveletBasis} from "./discrete-wavelets/src/wavelets/wavelets";
 export * from "./wasmlets/src/functional";
 export * from "./entropy/index";
+export * from "./router/index";
 import { add, assertValidFilters, dot, createArray, assertValidCoeffs, assertValidApproxDetail, mulScalar, padElement, padWidths, waveletFromScalingNumbers } from "./discrete-wavelets/src/helpers";
 
 export * as WasmletLib from './wasmlet';

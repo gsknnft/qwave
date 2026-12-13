@@ -5,7 +5,7 @@ import ts from "./tsconfig.json";
 const externalDeps = [
   "fs", "path", "os", "http", "https", "stream", "zlib",
   "events", "buffer", "util", "crypto", "child_process", "readline",
-  "wasmlets", "discrete-wavelets", "@gsknnft/fft-ts" // Include wasmlets and its bridge as externals
+  "wasmlets", "discrete-wavelets", "@gsknnft/fft-ts", "ml-matrix" // Include wasmlets and its bridge as externals
   // keep only runtime externals here
 ];
 
