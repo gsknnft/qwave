@@ -43,6 +43,7 @@
     "dist/entropy/**",
     "dist/discrete-wavelets/src/**",
     "dist/wasmlet/**",
+    "dist/router/**",
     "dist/wasmlets/src/**",
     "dist/types/**",
     "README.md",
