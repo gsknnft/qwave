@@ -1,6 +1,6 @@
 {
   "name": "@gsknnft/qwave",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "A high-performance, extensible TypeScript library for wavelet transforms with native bindings for Node.js",
   "type": "module",
   "private": false,
