@@ -15,6 +15,18 @@ const tsPaths =
     : [];
 
 export default defineConfig({
+  plugins: [{
+    name: "qwave-emscripten-node-loader",
+    enforce: "pre",
+    transform(code, id) {
+      if (!id.endsWith("/wasmlets/src/wasm/wavelib.js")) return;
+      // The generated loader runs in both browsers and Node. Keep Node's builtin
+      // dynamic so Vite cannot substitute a browser stub inside its Node branch.
+      return 'const importBuiltin = name => import(/* @vite-ignore */ name);\n' +
+        code.replace('import("module")', 'importBuiltin("node:module")')
+          .replaceAll("import.meta.url", '(typeof __filename === "string" ? __filename : import.meta.url)');
+    },
+  }],
   build: {
     lib: {
       entry: path.resolve(__dirname, "./src/index.ts"),
